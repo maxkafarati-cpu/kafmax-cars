@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kafmax Cars | The cars you slow down to look at</title>
+<meta name="description" content="A showcase of real cars from BMW, Porsche, Mercedes-Benz, Lexus, Lamborghini, Ferrari, Audi and Range Rover. Look closer, then ask about one on WhatsApp.">
+<meta name="theme-color" content="#07110f">
+<link rel="canonical" href="https://kafmax-cars.maxkafarati.workers.dev/">
+<meta property="og:title" content="Kafmax Cars">
+<meta property="og:description" content="The cars you slow down to look at.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kafmax-cars.maxkafarati.workers.dev/">
+<meta property="og:image" content="https://kafmax-cars.maxkafarati.workers.dev/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('still')</script>
+</head>
+<body>
+<a class="skip" href="#cars">Skip the film, go to the cars</a>
+
+<header id="head">
+  <a class="logo" href="#top" aria-label="Kafmax Cars, back to the top">Kafmax <span>Cars</span></a>
+  <nav aria-label="Main"><a href="#cars">The cars</a><a href="#ask">Ask about one</a></nav>
+  <button id="sound" type="button" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Sound off</span></button>
+</header>
+
+<main id="top">
+  <section class="film" id="film" data-tone="dark" aria-label="Opening film">
+    <div class="stage">
+      <picture class="poster"><source media="(max-aspect-ratio:4/5)" srcset="img/film-tall.webp"><img src="img/film-1.webp" alt="A white Lamborghini Huracán STO with its headlights on, seen past the edge of a dark garage door" width="1280" height="720" fetchpriority="high"></picture>
+      <canvas id="reel" width="1280" height="720" aria-hidden="true"></canvas>
+      <div class="shade" aria-hidden="true"></div>
+
+      <div class="say intro" data-from="-1" data-to=".13">
+        <h1>The cars you slow down to look at.</h1>
+        <p>BMW, Porsche, Mercedes-Benz, Lexus, Lamborghini, Ferrari and more. Scroll to open the garage.</p>
+        <p class="go"><a class="btn" href="#cars">See the cars</a></p>
+      </div>
+      <p class="say" data-from=".235" data-to=".325">Somebody spent a year on that one crease.</p>
+      <p class="say" data-from=".375" data-to=".455">This is the view you pay for.</p>
+      <p class="say top" data-from=".505" data-to=".615">Then someone presses the button.</p>
+      <p class="say top" data-from=".68" data-to=".79">Give it an empty road and it stops being polite.</p>
+      <p class="say top" data-from=".855" data-to=".945">Stay out until the light goes.</p>
+
+      <div class="where" aria-hidden="true"><b id="chapter">Lights on</b><span id="which">Lamborghini Huracán STO</span></div>
+      <div class="count" aria-hidden="true"><div id="ticks"></div><span><em id="num">1</em> of 6</span></div>
+      <div class="load" id="load" role="status">Loading the film</div>
+      <div class="flare" id="flare" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="cars" id="cars" data-tone="light">
+    <div class="pin">
+      <div class="lead">
+        <h2>Eleven cars worth asking about</h2>
+        <nav id="marques" aria-label="Jump to a make"></nav>
+      </div>
+      <div class="track" id="track"></div>
+    </div>
+  </section>
+
+  <section class="note" data-tone="light">
+    <h2>What earns a place here</h2>
+    <div>
+      <p>Some are here for the engine. A V12 with no turbo in the way, a flat-six that wants to be worked hard. Some are here for the shape, and one or two because a street goes quiet when they pass.</p>
+      <p>There is a big Lexus too, because in Lagos the car that impresses you at the light is not always the car you want on the road home.</p>
+    </div>
+  </section>
+
+  <section class="grow" id="grow" data-tone="light">
+    <div class="pin">
+      <figure id="growpic"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/lcwide-tall.webp"><img src="img/lcwide.webp" alt="A silver Lexus LC 500 driving at sunset" width="1920" height="1280" loading="lazy"></picture></figure>
+      <div class="over" id="growtext"><h2>Six o'clock, windows down.</h2><p>The Lexus LC 500 in the only light it needs.</p><p><button class="btn" type="button" data-open="lc">Look closer</button></p></div>
+    </div>
+  </section>
+
+  <section class="ask" id="ask" data-tone="dark">
+    <figure><img id="askpic" src="img/svj.webp" alt="" width="760" height="950" loading="lazy"></figure>
+    <div>
+      <h2>Ask about a car</h2>
+      <p>Prices are on request. Choose the car and your message opens in WhatsApp with it filled in. Nothing is sent until you press send there.</p>
+      <form id="form">
+        <label class="full">Car<select name="car" id="askcar"></select></label>
+        <label>Your name<input name="name" id="askname" autocomplete="name" required maxlength="60"></label>
+        <label>Where you are<input name="place" id="askplace" placeholder="e.g. Lekki, Lagos" maxlength="80"></label>
+        <label class="full">Anything else<textarea name="more" id="askmore" rows="3" maxlength="400"></textarea></label>
+        <button class="btn" type="submit">Open WhatsApp</button>
+        <a class="plain" href="https://wa.me/2348072470751" target="_blank" rel="noopener">+234 807 247 0751</a>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="legal">Kafmax Cars is a showcase. It is not an official dealer or partner of any maker shown. Car names and trademarks belong to their owners. The pictures show cars of each model, not a particular car for sale.</p>
+  <details id="credits"><summary>Photo, film and sound credits</summary><div id="creditlist"></div></details>
+  <p>Website by <a href="https://allexpertstudio.maxkafarati.workers.dev" target="_blank" rel="noopener">Austin K.</a></p>
+</footer>
+
+<dialog id="look" aria-labelledby="lookname">
+  <button class="x" type="button" id="shut" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17"/></svg></button>
+  <div class="big"><img id="lookpic" src="img/svj.webp" alt="" width="1280" height="1600" loading="lazy"></div>
+  <div class="facts">
+    <p id="lookmake"></p><h2 id="lookname"></h2><p id="lookline"></p>
+    <dl id="lookfacts"></dl>
+    <p class="price">Price on request</p>
+    <p class="go"><a class="btn" id="lookask" target="_blank" rel="noopener">Ask on WhatsApp</a></p>
+    <p class="step"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></p>
+    <p class="small" id="lookby"></p>
+  </div>
+</dialog>
+
+<noscript><p class="nojs">Turn on JavaScript to see the film and the cars. You can still reach us on <a href="https://wa.me/2348072470751">WhatsApp</a>.</p></noscript>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
